@@ -1,0 +1,9 @@
+{
+  "name": "Claude Orange",
+  "base": "dark",
+  "overrides": {
+    "permission": "rgb(215,119,87)",
+    "permissionShimmer": "rgb(245,149,117)",
+    "suggestion": "rgb(215,119,87)"
+  }
+}

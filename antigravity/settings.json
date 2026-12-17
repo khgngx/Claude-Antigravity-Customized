@@ -1,0 +1,17 @@
+{
+  "colorScheme": "tokyo night",
+  "permissions": {
+    "allow": [
+      "command(gh)",
+      "command(git checkout)",
+      "command(ls)"
+    ]
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "__HOME__/.gemini/antigravity-cli/statusline/statusline.sh"
+  },
+  "trustedWorkspaces": [
+    "__HOME__"
+  ]
+}

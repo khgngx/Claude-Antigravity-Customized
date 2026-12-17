@@ -1,0 +1,1 @@
+{ "name": "session-label", "version": "0.1.0", "description": "A colored, clickable name chip above the prompt to tell sessions apart", "types": "./types/index.d.ts" }

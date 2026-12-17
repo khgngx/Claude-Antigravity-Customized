@@ -1,0 +1,11 @@
+{
+  "name": "claude-terminal-focus",
+  "displayName": "Claude Terminal Focus",
+  "description": "Focuses the VS Code terminal where Claude Code just finished, and flashes it green when you open it.",
+  "version": "0.0.1",
+  "publisher": "local",
+  "license": "UNLICENSED",
+  "engines": { "vscode": "^1.80.0" },
+  "main": "./extension.js",
+  "activationEvents": ["onStartupFinished", "onUri"]
+}

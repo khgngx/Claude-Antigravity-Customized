@@ -1,0 +1,11 @@
+{
+  "notifier": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "payload=$(cat); printf '%s' \"$payload\" | NOTIFY_SOURCE=agy AGENT_PID=$PPID nohup \"$HOME/.claude/notifier/notify.sh\" >/dev/null 2>&1 & echo '{}'",
+        "timeout": 10
+      }
+    ]
+  }
+}

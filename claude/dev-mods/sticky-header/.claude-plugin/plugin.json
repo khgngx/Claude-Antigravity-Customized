@@ -1,0 +1,1 @@
+{ "name": "sticky-header", "version": "0.1.0", "description": "Keeps the Claude Code header (logo, version, model, plan, folder) pinned above the prompt" }

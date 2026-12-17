@@ -1,0 +1,9 @@
+.DS_Store
+# runtime files the status line scripts write next to themselves
+antigravity-cli/statusline/usage.json
+antigravity-cli/statusline/last-input.json
+antigravity-cli/statusline/tickers/
+# never commit credentials
+*.key
+.env
+oauth_creds.json

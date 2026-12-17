@@ -1,0 +1,7 @@
+{
+  "preferences": {
+    "coworkBrowserToolsEnabled": true,
+    "coworkPreferredBrowser": "built_in",
+    "launchPreviewStorage": "shared"
+  }
+}
