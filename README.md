@@ -60,7 +60,7 @@ Everything I configured by hand for **Claude** and **Antigravity** lives in two 
 | Antigravity CLI | `tokyo night` color scheme, `TURBO` permission preset, status line matching Claude's, `swarm` plugin on |
 | Antigravity IDE | The nine extensions I use (Python, Go, Docker, clangd, Ruby LSP, pyrefly...) |
 | Notifications | One finish banner shared by both agents: native macOS notification, terminal flash, VS Code terminal-focus extension |
-| MCP | StitchMCP template; the API key comes from `STITCH_API_KEY`, never from the repo |
+| MCP (optional) | StitchMCP template. It is the only part that needs an API key, which is never stored in the repo. Skip it and everything else still installs |
 
 <p align="right"><a href="#readme-top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/top-dark.svg"><img src=".github/assets/top-light.svg" width="26" height="26" alt="Back to top"></picture></a></p>
 
@@ -105,12 +105,13 @@ install.sh      Runs both installers
    ```sh
    ./install.sh --dry-run
    ```
-3. Install both sides, or just one
+3. Install both sides, or just one. No API key or manual copying is needed.
    ```sh
-   ./install.sh                                 # Claude + Antigravity
-   ./claude/install.sh                          # Claude only
-   STITCH_API_KEY=... ./antigravity/install.sh  # Antigravity only
+   ./install.sh                  # Claude + Antigravity
+   ./claude/install.sh           # Claude only
+   ./antigravity/install.sh      # Antigravity only
    ```
+   Optional: to also set up the StitchMCP server, pass your own key: `STITCH_API_KEY=... ./antigravity/install.sh`.
 4. Restart Claude Code, Claude desktop, and `agy`.
 
 <p align="right"><a href="#readme-top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/top-dark.svg"><img src=".github/assets/top-light.svg" width="26" height="26" alt="Back to top"></picture></a></p>

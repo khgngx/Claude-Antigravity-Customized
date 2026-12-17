@@ -43,7 +43,8 @@ if [ -n "${STITCH_API_KEY:-}" ]; then
   rm -f "$mcp"
   [ "$dry" -eq 1 ] || chmod 600 "$g/config/mcp_config.json"
 else
-  say "note: STITCH_API_KEY not set -> StitchMCP not configured. Re-run: STITCH_API_KEY=... ./antigravity/install.sh"
+  say "info: StitchMCP skipped. It is optional and the only part that needs an API key; everything else is installed."
+  say "      To enable it later: STITCH_API_KEY=... ./antigravity/install.sh"
 fi
 
 # The finish banner is shared with Claude Code; agy's Stop hook calls ~/.claude/notifier/notify.sh.
